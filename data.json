@@ -6,41 +6,41 @@
   "currency": "USD",
   "daily": [],
   "display_name": "La Bella MD (Myrtle Beach)",
-  "generated_at": "2026-11-12T05:15:07.639163-08:00",
+  "generated_at": "2026-11-19T05:15:07.378507-08:00",
   "headline": [
     {
       "format": "int",
       "key": "crm_leads",
       "label": "Leads in CRM (people)",
-      "prior": 35,
+      "prior": 34,
       "trend": [
-        36,
         27,
         29,
         17,
         30,
         32,
         35,
-        34
+        34,
+        27
       ],
-      "value": 34
+      "value": 27
     },
     {
       "format": "int",
       "key": "crm_leads_raw",
       "label": "Lead submissions",
-      "prior": 35,
+      "prior": 34,
       "trend": [
-        36,
         27,
         29,
         17,
         30,
         32,
         35,
-        34
+        34,
+        27
       ],
-      "value": 34
+      "value": 27
     },
     {
       "format": "money",
@@ -62,9 +62,9 @@
   ],
   "insight": null,
   "insights": {
-    "creative": "From the campaign tags on the leads, the HydraFacial offer led this week and the Botox unit-price offer came second. The ad copy and images cannot be seen until the ad account is connected. Once it is, worth testing a HydraFacial ad that shows the treatment start to finish, since that offer brought the most leads this week.",
-    "doing": "34 new leads reached the CRM this week, about level with 35 the week before and the third highest of the eight weeks shown. Ad spend and cost per lead still cannot be shown because the Meta ad account for this location is not connected to the report.",
-    "look_into": "Leads came in every day of the week. The HydraFacial offer brought more leads than the Botox unit-price offer this week, the reverse of the week before. A few leads carry a social media source with no campaign tag, so the split is approximate.",
+    "creative": "From the campaign tags on the leads, the Botox unit-price offer led this week and the HydraFacial offer came second, after HydraFacial led the week before. The ad copy and images cannot be seen until the ad account is connected. Once it is, worth testing a Botox ad that walks through a first visit, since the two offers keep trading the lead and Botox is ahead right now.",
+    "doing": "27 new leads reached the CRM this week, down from 34 the week before. Ad spend and cost per lead still cannot be shown because the Meta ad account for this location is not connected to the report.",
+    "look_into": "Leads came in every day, with the most on Nov 12. The Botox unit-price offer brought more leads than the HydraFacial offer this week, the reverse of the week before. A few leads have no campaign tag, so the split is approximate.",
     "next": "We recommend sharing access to the Myrtle Beach ad account this week. It is still the one step that would put spend and cost per lead next to the lead count."
   },
   "labels": {
@@ -77,8 +77,8 @@
     "cost_per_booking": null,
     "cost_per_message": null,
     "cpl": 0.0,
-    "crm_leads": 34,
-    "crm_leads_raw": 34,
+    "crm_leads": 27,
+    "crm_leads_raw": 27,
     "ctr": null,
     "google_conversions": 0,
     "google_spend": 0,
@@ -105,8 +105,8 @@
     "cost_per_booking": null,
     "cost_per_message": null,
     "cpl": 0.0,
-    "crm_leads": 35,
-    "crm_leads_raw": 35,
+    "crm_leads": 34,
+    "crm_leads_raw": 34,
     "ctr": null,
     "google_conversions": 0,
     "google_spend": 0,
@@ -171,7 +171,7 @@
         "ok": true
       },
       {
-        "detail": "raw 34, counted 34",
+        "detail": "raw 27, counted 27",
         "name": "crm_leads",
         "ok": true
       },
@@ -206,7 +206,7 @@
         "ok": true
       },
       {
-        "detail": "raw rows by date: 2026-11-05=3, 2026-11-06=4, 2026-11-07=7, 2026-11-08=7, 2026-11-09=4, 2026-11-10=5, 2026-11-11=4; report has no daily audit rows",
+        "detail": "raw rows by date: 2026-11-12=9, 2026-11-13=2, 2026-11-14=3, 2026-11-15=5, 2026-11-16=3, 2026-11-17=2, 2026-11-18=3; report has no daily audit rows",
         "name": "raw_rows_covered",
         "ok": true
       },
@@ -221,7 +221,7 @@
         "ok": true
       },
       {
-        "detail": "meta pixel leads 0.00, CRM leads 34",
+        "detail": "meta pixel leads 0.00, CRM leads 27",
         "name": "tracking_drift",
         "ok": true
       }
@@ -229,8 +229,8 @@
     "status": "pass"
   },
   "window": {
-    "end": "2026-11-11",
-    "label": "Nov 5 to Nov 11",
-    "start": "2026-11-05"
+    "end": "2026-11-18",
+    "label": "Nov 12 to Nov 18",
+    "start": "2026-11-12"
   }
 }
