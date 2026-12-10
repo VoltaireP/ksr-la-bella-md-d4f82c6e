@@ -1,47 +1,45 @@
 {
   "actions": [
-    "Raised the HydraFacial lead form campaign budget from $39 to $40 per day.",
-    "Lowered the $8.99 Tox campaign budget from $48 to $47 per day.",
-    "Raised the budget on the La Bella winner video ad set from $2.50 to $5.00 per day.",
-    "Turned off the $199 HydraFacial retargeting ad set with the October 29 creatives."
+    "Dec 5: launched two new winter HydraFacial ads for returning visitors, one image and one video (Winter 1-RTG-IMG-Book, Winter 1-RTG-VID-Book).",
+    "Dec 5: updated the September HydraFacial image ad (DCT-IMG- Sept HF IMG-Book); it passed Meta review again and is active."
   ],
   "alarms": [],
   "campaigns": [
     {
       "campaign_name": "[ RELAUNCHED 7.7.2026] KS-DCT- $8.99- Last Push-Botox Leads-CBO",
-      "cost_per_lpv": 1.06,
-      "cost_per_result": 13.4,
-      "cpc": 0.95,
-      "cpm": 26.45,
-      "impressions": 13171,
-      "landing_page_views": 330,
-      "link_clicks": 365,
-      "messages": 2,
-      "pixel_leads": 26,
+      "cost_per_lpv": 1.03,
+      "cost_per_result": 7.32,
+      "cpc": 0.96,
+      "cpm": 22.7,
+      "impressions": 14194,
+      "landing_page_views": 313,
+      "link_clicks": 337,
+      "messages": 3,
+      "pixel_leads": 44,
       "platform": "Meta",
-      "reach": 7560,
+      "reach": 8312,
       "result_type": "Website leads",
-      "results": 26.0,
-      "spend": 348.34,
+      "results": 44.0,
+      "spend": 322.18,
       "unique_outbound_clicks": 0,
       "uo_ctr": null
     },
     {
       "campaign_name": "(KS)MM | Cold Hydrafacial | Relaunched Apr 2026  | On FB Lead Form- CBO",
-      "cost_per_lpv": 58.33,
-      "cost_per_result": 17.16,
-      "cpc": 1.44,
-      "cpm": 35.93,
-      "impressions": 8116,
-      "landing_page_views": 5,
-      "link_clicks": 203,
+      "cost_per_lpv": 34.75,
+      "cost_per_result": 16.35,
+      "cpc": 1.18,
+      "cpm": 31.29,
+      "impressions": 8885,
+      "landing_page_views": 8,
+      "link_clicks": 235,
       "messages": 0,
       "pixel_leads": 17,
       "platform": "Meta",
-      "reach": 4056,
+      "reach": 3834,
       "result_type": "Website leads",
       "results": 17.0,
-      "spend": 291.64,
+      "spend": 278.03,
       "unique_outbound_clicks": 0,
       "uo_ctr": null
     },
@@ -49,18 +47,18 @@
       "campaign_name": "KS- La Bella - Video Views Campaign-ABO",
       "cost_per_lpv": null,
       "cost_per_result": 0.01,
-      "cpc": 15.2,
-      "cpm": 8.71,
-      "impressions": 6983,
+      "cpc": 68.13,
+      "cpm": 8.69,
+      "impressions": 7841,
       "landing_page_views": 0,
-      "link_clicks": 4,
+      "link_clicks": 1,
       "messages": 0,
       "pixel_leads": 0,
       "platform": "Meta",
-      "reach": 3089,
+      "reach": 3271,
       "result_type": "Video plays",
-      "results": 6330.0,
-      "spend": 60.79,
+      "results": 7144.0,
+      "spend": 68.13,
       "unique_outbound_clicks": 0,
       "uo_ctr": null
     }
@@ -69,100 +67,100 @@
   "currency": "USD",
   "daily": [],
   "display_name": "La Bella MD (Myrtle Beach)",
-  "generated_at": "2026-12-03T05:15:29.526992-08:00",
+  "generated_at": "2026-12-10T05:15:29.912868-08:00",
   "headline": [
     {
       "format": "money",
       "key": "spend",
       "label": "Ad spend",
-      "prior": 661.66,
+      "prior": 700.84,
       "trend": [
-        689.5,
         666.55,
         653.12,
         672.05,
         656.03,
         653.48,
         661.66,
-        700.77
+        700.84,
+        668.34
       ],
-      "value": 700.77
+      "value": 668.34
     },
     {
       "format": "int",
       "key": "pixel_leads",
       "label": "Leads (Meta)",
-      "prior": 62,
+      "prior": 43,
       "trend": [
-        112,
         86,
         109,
         103,
         97,
         103,
         62,
-        43
+        43,
+        61
       ],
-      "value": 43
+      "value": 61
     },
     {
       "format": "int",
       "key": "crm_leads",
       "label": "Leads in CRM (people)",
-      "prior": 25,
+      "prior": 29,
       "trend": [
-        17,
         30,
         32,
         35,
         34,
         27,
         25,
-        29
+        29,
+        26
       ],
-      "value": 29
+      "value": 26
     },
     {
       "format": "int",
       "key": "crm_leads_raw",
       "label": "Lead submissions",
-      "prior": 25,
+      "prior": 29,
       "trend": [
-        17,
         30,
         32,
         35,
         34,
         27,
         25,
-        29
+        29,
+        26
       ],
-      "value": 29
+      "value": 26
     },
     {
       "format": "money",
       "key": "cpl",
       "label": "Cost per CRM lead",
-      "prior": 26.47,
+      "prior": 24.17,
       "trend": [
-        40.56,
         22.22,
         20.41,
         19.2,
         19.29,
         24.2,
         26.47,
-        24.16
+        24.17,
+        25.71
       ],
-      "value": 24.16
+      "value": 25.71
     }
   ],
   "insight": null,
   "insights": {
-    "creative": "The top ad is an image for Tox at $8.99 per unit. It opens with 'Myrtle Beach: Looking for 15 Men & Women to Try Tox at Just $8.99/Unit' and stresses that only 15 spots are left (18 Meta leads). Next is the HydraFacial plus free dermaplaning for $199 ad, which opens with 'Your skin has been through a summer' (10 Meta leads). Worth testing the same 15-spots, limited-time framing on the $199 HydraFacial offer, since that is what the leading Tox ad uses.",
-    "doing": "29 people came in as new leads in the CRM this week, up from 25 the week before, at $24.16 per lead compared with $26.47.",
-    "look_into": "Meta counted 43 leads, but 29 people reached the CRM. A gap of 14 is worth checking, to see whether some form leads are not making it into the CRM.",
-    "next": "We recommend refreshing the HydraFacial ads for winter. They still open with a summer sun message, and that campaign brought 17 Meta leads this week, so a seasonal version is worth testing."
+    "creative": "The $8.99 Botox image ad led with 34 Meta leads at $6.24. It opens 'Looking for 15 men and women to try tox at just $8.99 a unit' and leans on 15 final spots. The newer Botox control added 6 at $8.72. The $199 HydraFacial video for returning visitors, now opening on cooler-weather skin, brought 8 at $16.89, against 3 at $22.02 for the summer version. Worth testing the limited-spots angle on the HydraFacial offer, since it drives the Botox ads.",
+    "doing": "26 leads reached the CRM this week at $25.71 each, on $668.34 of spend, against 29 at $24.17 the week before. Lead volume dipped by 3 and the cost per lead rose slightly.",
+    "look_into": "Meta counted 61 leads against 26 in the CRM, a wider gap than the week before (43 against 29). Since Meta's Botox count changed on Nov 19 the two numbers should sit close, so this gap is worth a closer look.",
+    "next": "We recommend matching this week's Meta Botox leads against the new CRM contacts one by one, to find where the extra Meta leads come from before any budget moves."
   },
   "labels": {
     "cpl": "Cost per CRM lead",
@@ -174,27 +172,27 @@
     "appointments_booked": 0,
     "appointments_showed": 0,
     "cost_per_booking": null,
-    "cost_per_message": 350.38,
-    "cpl": 24.16,
-    "crm_leads": 29,
-    "crm_leads_raw": 29,
-    "ctr": 0.020233,
+    "cost_per_message": 222.78,
+    "cpl": 25.71,
+    "crm_leads": 26,
+    "crm_leads_raw": 26,
+    "ctr": 0.018532,
     "google_conversions": 0,
     "google_spend": 0,
-    "impressions": 28270,
-    "landing_page_views": 335,
-    "link_clicks": 572,
-    "messages": 2,
+    "impressions": 30920,
+    "landing_page_views": 321,
+    "link_clicks": 573,
+    "messages": 3,
     "meta_cpl": null,
     "meta_crm_leads": null,
-    "meta_spend": 700.77,
+    "meta_spend": 668.34,
     "odoo_leads": 0,
     "odoo_order_value": 0,
     "odoo_orders": 0,
     "odoo_won": 0,
-    "pixel_leads": 43,
-    "reach": 14705,
-    "spend": 700.77,
+    "pixel_leads": 61,
+    "reach": 15417,
+    "spend": 668.34,
     "tiktok_leads": 0,
     "tiktok_spend": 0
   },
@@ -202,27 +200,27 @@
     "appointments_booked": 0,
     "appointments_showed": 0,
     "cost_per_booking": null,
-    "cost_per_message": 165.41,
-    "cpl": 26.47,
-    "crm_leads": 25,
-    "crm_leads_raw": 25,
-    "ctr": 0.019574,
+    "cost_per_message": 350.42,
+    "cpl": 24.17,
+    "crm_leads": 29,
+    "crm_leads_raw": 29,
+    "ctr": 0.020228,
     "google_conversions": 0,
     "google_spend": 0,
-    "impressions": 29478,
-    "landing_page_views": 342,
-    "link_clicks": 577,
-    "messages": 4,
+    "impressions": 28278,
+    "landing_page_views": 335,
+    "link_clicks": 572,
+    "messages": 2,
     "meta_cpl": null,
     "meta_crm_leads": null,
-    "meta_spend": 661.66,
+    "meta_spend": 700.84,
     "odoo_leads": 0,
     "odoo_order_value": 0,
     "odoo_orders": 0,
     "odoo_won": 0,
-    "pixel_leads": 62,
-    "reach": 14471,
-    "spend": 661.66,
+    "pixel_leads": 43,
+    "reach": 14722,
+    "spend": 700.84,
     "tiktok_leads": 0,
     "tiktok_spend": 0
   },
@@ -233,62 +231,62 @@
     {
       "ad_name": "DCT-IMG- New Copy + Winner Ad- Learn More",
       "campaign_name": "[ RELAUNCHED 7.7.2026] KS-DCT- $8.99- Last Push-Botox Leads-CBO",
-      "cost_per_result": 12.58,
+      "cost_per_result": 6.24,
       "crm_leads": null,
-      "hook": "Image. Opens 'Myrtle Beach: Looking for 15 Men & Women to Try Tox at Just $8.99/Unit', only 15 spots, last-chance offer.",
-      "link_clicks": 304,
+      "hook": "Image. Opens 'Looking for 15 men and women to try tox at just $8.99 a unit', 15 final spots, first come first served.",
+      "link_clicks": 257,
       "messages": 1,
-      "pixel_leads": 18,
-      "preview_url": "https://fb.me/2mDgmVeFgLVNhGR",
-      "spend": 238.96
+      "pixel_leads": 34,
+      "preview_url": "https://fb.me/24wRQrkEYro4NdS",
+      "spend": 218.44
     },
     {
-      "ad_name": "Control 1-RTG-EP 1614057067403737-Book",
+      "ad_name": "Updated 12.8-DCT-RTG-La Bella Vids-Book",
       "campaign_name": "(KS)MM | Cold Hydrafacial | Relaunched Apr 2026  | On FB Lead Form- CBO",
-      "cost_per_result": 12.11,
+      "cost_per_result": 16.89,
       "crm_leads": null,
-      "hook": "HydraFacial plus free dermaplaning for $199. Opens 'Your skin has been through a summer', no downtime, limited spots.",
-      "link_clicks": 97,
+      "hook": "Video, returning visitors. HydraFacial plus dermaplaning for $199, opens on skin after a year of sun and now cooler weather.",
+      "link_clicks": 136,
       "messages": 0,
-      "pixel_leads": 10,
-      "preview_url": "https://fb.me/1XiuTTSrTL0LMVb",
-      "spend": 121.06
-    },
-    {
-      "ad_name": "DCT-Oct IMG-Book",
-      "campaign_name": "[ RELAUNCHED 7.7.2026] KS-DCT- $8.99- Last Push-Botox Leads-CBO",
-      "cost_per_result": 10.54,
-      "crm_leads": null,
-      "hook": "Image. Same $8.99 per unit Tox copy: 15 spots for local men and women, offer ends once the spots are claimed.",
-      "link_clicks": 24,
-      "messages": 1,
-      "pixel_leads": 4,
-      "preview_url": "https://fb.me/2scvWbRGpy5Axxz",
-      "spend": 52.71
-    },
-    {
-      "ad_name": "DCT-RTG-La Bella Vids-Book",
-      "campaign_name": "(KS)MM | Cold Hydrafacial | Relaunched Apr 2026  | On FB Lead Form- CBO",
-      "cost_per_result": 21.95,
-      "crm_leads": null,
-      "hook": "Video. HydraFacial plus free dermaplaning for $199. Opens 'Your skin has been through a summer', limited spots.",
-      "link_clicks": 68,
-      "messages": 0,
-      "pixel_leads": 4,
-      "preview_url": "https://fb.me/251mL4vJI6fsEkF",
-      "spend": 87.81
+      "pixel_leads": 8,
+      "preview_url": "https://fb.me/2yOacqLanjXgsP2",
+      "spend": 135.16
     },
     {
       "ad_name": "11.18.26-Control- IMG- EP 1631686068974170- Learn More",
       "campaign_name": "[ RELAUNCHED 7.7.2026] KS-DCT- $8.99- Last Push-Botox Leads-CBO",
-      "cost_per_result": 13.09,
+      "cost_per_result": 8.72,
       "crm_leads": null,
-      "hook": "Image. 'Last Chance: $8.99 Tox Deal' headline, 15 spots for local men and women, results can last 3 to 6 months.",
-      "link_clicks": 34,
+      "hook": "Image. Same $8.99 a unit tox offer, 15 final spots, no surgery or downtime, results can last 3 to 6 months.",
+      "link_clicks": 46,
       "messages": 0,
+      "pixel_leads": 6,
+      "preview_url": "https://fb.me/2tyJhGkivRxTUsE",
+      "spend": 52.33
+    },
+    {
+      "ad_name": "DCT-Oct IMG-Book",
+      "campaign_name": "[ RELAUNCHED 7.7.2026] KS-DCT- $8.99- Last Push-Botox Leads-CBO",
+      "cost_per_result": 8.21,
+      "crm_leads": null,
+      "hook": "Image. $8.99 a unit tox offer for 15 final spots, softens forehead lines, frown lines and crow's feet.",
+      "link_clicks": 33,
+      "messages": 2,
       "pixel_leads": 4,
-      "preview_url": "https://fb.me/2kNMhppZTD10D0U",
-      "spend": 52.36
+      "preview_url": "https://fb.me/25Wb5VJdac2NulN",
+      "spend": 49.24
+    },
+    {
+      "ad_name": "Control 1-RTG-EP 1614057067403737-Book",
+      "campaign_name": "(KS)MM | Cold Hydrafacial | Relaunched Apr 2026  | On FB Lead Form- CBO",
+      "cost_per_result": 22.02,
+      "crm_leads": null,
+      "hook": "Returning-visitor ad. HydraFacial plus dermaplaning for $199, opens on skin after a summer of sun and heat.",
+      "link_clicks": 54,
+      "messages": 0,
+      "pixel_leads": 3,
+      "preview_url": "https://fb.me/2o7RLcOpClNlQzs",
+      "spend": 66.06
     }
   ],
   "unavailable": [
@@ -309,7 +307,7 @@
         "ok": true
       },
       {
-        "detail": "meta 700.77, google 0.00, tiktok 0.00, total 700.77",
+        "detail": "meta 668.34, google 0.00, tiktok 0.00, total 668.34",
         "name": "spend",
         "ok": true
       },
@@ -319,12 +317,12 @@
         "ok": true
       },
       {
-        "detail": "raw 29, counted 29",
+        "detail": "raw 26, counted 26",
         "name": "crm_leads",
         "ok": true
       },
       {
-        "detail": "expected 24.16, got 24.16",
+        "detail": "expected 25.71, got 25.71",
         "name": "cpl",
         "ok": true
       },
@@ -354,7 +352,7 @@
         "ok": true
       },
       {
-        "detail": "raw rows by date: 2026-11-26=6, 2026-11-27=3, 2026-11-28=4, 2026-11-29=7, 2026-11-30=4, 2026-12-01=4, 2026-12-02=4; report has no daily audit rows",
+        "detail": "raw rows by date: 2026-12-03=9, 2026-12-04=5, 2026-12-05=3, 2026-12-06=3, 2026-12-07=6, 2026-12-08=3; report has no daily audit rows",
         "name": "raw_rows_covered",
         "ok": true
       },
@@ -369,16 +367,16 @@
         "ok": true
       },
       {
-        "detail": "meta pixel leads 43.00, CRM leads 29",
+        "detail": "meta pixel leads 61.00, CRM leads 26",
         "name": "tracking_drift",
-        "ok": true
+        "ok": false
       }
     ],
-    "status": "pass"
+    "status": "warn"
   },
   "window": {
-    "end": "2026-12-02",
-    "label": "Nov 26 to Dec 2",
-    "start": "2026-11-26"
+    "end": "2026-12-09",
+    "label": "Dec 3 to Dec 9",
+    "start": "2026-12-03"
   }
 }
